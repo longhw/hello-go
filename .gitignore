@@ -1,0 +1,19 @@
+# 可执行文件（通常与项目名同名）
+/bin/
+/dist/
+/hello-go
+
+# 依赖和IDE配置
+/vendor/
+/.idea/
+.vscode/
+
+# Go 相关文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
